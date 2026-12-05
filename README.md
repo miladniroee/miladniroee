@@ -3,12 +3,12 @@
 # Hey, I'm Milad 👋
 
 **Laravel developer by day · Golang learner by night**  
-Building clean backends
+Building clean backends from Tehran
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/miladniroee)
 [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/12741671)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/miladadmin.7)
-[![Telegram](https://img.shields.io/badge/DevTwitter-00aaef.svg?style=for-the-badge&logoColor=white&logo=telegram)](https://t.me/DevTwitter)
+[![Telegram](https://img.shields.io/badge/Telegram-%2326A5E4.svg?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/DevTwitter)
 
 </div>
 
@@ -25,11 +25,14 @@ Building clean backends
 
 ## 🌟 Featured Projects
 
-| Project | Description | Stars |
-|---------|-------------|-------|
-| [ai-rtl-resolver](https://github.com/miladniroee/ai-rtl-resolver) | AI chatbot that automatically fixes RTL/LTR text direction issues | ⭐ 75 |
-| [php-mvc-simple-framework](https://github.com/miladniroee/php-mvc-simple-framework) | A lightweight PHP MVC framework with zero dependencies — no Composer needed | ⭐ 24 |
-| [telegram-bridge-server](https://github.com/miladniroee/telegram-bridge-server) | Flask proxy server that bridges Telegram Bot API with your apps | ⭐ 12 |
+| Project | Description | Stack | Stars |
+|---------|-------------|-------|-------|
+| [ai-rtl-resolver](https://github.com/miladniroee/ai-rtl-resolver) | AI chatbot that automatically fixes RTL/LTR text direction issues | TypeScript | ⭐ 123 |
+| [php-mvc-simple-framework](https://github.com/miladniroee/php-mvc-simple-framework) | A lightweight PHP MVC framework with zero dependencies — no Composer needed | PHP | ⭐ 25 |
+| [telegram-bridge-server](https://github.com/miladniroee/telegram-bridge-server) | Flask proxy server that bridges the Telegram Bot API with your apps | Python | ⭐ 13 |
+| [iran-currency-js](https://github.com/miladniroee/iran-currency-js) | Fetch and display live Iranian currency exchange rates | TypeScript | ⭐ 7 |
+| [livewire3-todo](https://github.com/miladniroee/livewire3-todo) | A simple todo app built with Laravel 10 and Livewire 3 | PHP | ⭐ 6 |
+| [Telegram-Ads-Manager](https://github.com/miladniroee/Telegram-Ads-Manager) | Telegram Ads Manager app written in Golang | Go | 🌱 |
 
 ---
 
@@ -57,6 +60,7 @@ Building clean backends
 
 **Currently Learning 🌱**  
 ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/postgresql-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 
 ---
